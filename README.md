@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Karan Harsh Singh 👋</h1>
 
 <p align="center">
-  <b>CSE @ BIT Mesra · Backend & Distributed Systems · Competitive Programmer</b>
+  <b>@ BIT Mesra · Backend & Distributed Systems · Competitive Programmer</b>
 </p>
 
 <p align="center">
@@ -14,11 +14,10 @@
 
 ### 🧑‍💻 About me
 
-- 🎓 B.Tech in **Computer Science & Engineering** at **BIT Mesra** (2024 – 2028) · CGPA **9.1 / 10**
-- 💼 Freelance Developer at **Mercor** — building full-stack MERN applications
+- 🎓 B.Tech in **BIT Mesra** (2024 – 2028)
+- 💼 Freelance Developer at **Mercor** — building full-stack applications
 - ⚡ I like building systems that are **fast, concurrent and fault-tolerant**: real-time engines, streaming pipelines, isolated sandboxes
 - 🧩 **800+** DSA problems solved across LeetCode (Guardian) and Codeforces
-- 🏛️ General Secretary, **IET BIT Mesra**
 - 📍 Lucknow, India
 
 ---
@@ -33,7 +32,7 @@
 - Load-tested **1M bids** across 512 workers at **~60,000 req/s**
 - Next.js dashboard that runs the Go test suite and turns `go test -json` output into plain-language reports
 
-#### 🛡️ [Vessel](https://github.com/karan-rathore123/Vessel) — Remote browser isolation system
+#### 🛡️ [Vessel] — Remote browser isolation system
 `Node.js` `Docker` `WebSockets` `CDP` `Puppeteer Core`
 
 - Streams headless Chromium frames over **CDP at 30 FPS** through a custom WebSocket reverse proxy, with zero cross-session data leakage
@@ -70,15 +69,6 @@
 </p>
 
 **Also:** gRPC · WebSockets · REST APIs · Prometheus · LLM APIs (Gemini, OpenAI) · AI agents · MongoDB Atlas Vector Search
-
----
-
-### 🏆 Achievements
-
-- 🥇 Ranked **403rd** in LeetCode Weekly Contest 503 (15,000+ participants)
-- 🥈 Ranked **20th** in IEEE Contest 2024 (300+) and **24th** in IET Contest 2025 (350+)
-- 🎯 **LeetCode Guardian** · 800+ problems solved
-- 🧑‍⚖️ Led technical evaluation for the **HatchFromScratch Hackathon**: 30+ teams, 100+ participants
 
 ---
 
