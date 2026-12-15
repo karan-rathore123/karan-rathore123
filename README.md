@@ -83,10 +83,6 @@
   <img src="https://streak-stats.demolab.com?user=karan-rathore123&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 </p>
 
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/Asuratrix?theme=dark&font=Inter&ext=contest" alt="LeetCode stats"/>
-</p>
-
 ---
 
 <p align="center"><i>Always up for talking about distributed systems, real-time infra or a good DP problem. Feel free to reach out!</i></p>
