@@ -39,7 +39,7 @@
 - TTL-based graceful reconnection that decouples sockets from container lifecycles, with automatic 2-minute garbage collection
 - Strict **Linux cgroup** limits via the Docker API to eliminate noisy neighbours
 
-#### 🤖 [PING MasterAI](https://github.com/karan-rathore123/PING-MasterAI) — One AI assistant on WhatsApp, Telegram & Discord
+#### 🤖 [PING MasterAI](https://ping-masterai.onrender.com/) — One AI assistant on WhatsApp, Telegram & Discord
 `Node.js` `Express` `MongoDB` `Gemini API` `Cloudflare Workers AI` `Discord.js`
 
 - Shared core with per-platform adapters: context-aware chat, text-to-image and natural-language reminders
