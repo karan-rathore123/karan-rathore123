@@ -32,7 +32,7 @@
 - Load-tested **1M bids** across 512 workers at **~60,000 req/s**
 - Next.js dashboard that runs the Go test suite and turns `go test -json` output into plain-language reports
 
-#### 🛡️ [Vessel] — Remote browser isolation system
+#### 🛡️ [Vessel](https://github.com/karan-rathore123/vessel.git) — Remote browser isolation system
 `Node.js` `Docker` `WebSockets` `CDP` `Puppeteer Core`
 
 - Streams headless Chromium frames over **CDP at 30 FPS** through a custom WebSocket reverse proxy, with zero cross-session data leakage
