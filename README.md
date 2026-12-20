@@ -18,7 +18,6 @@
 - 💼 Freelance Developer at **Mercor** — building full-stack applications
 - ⚡ I like building systems that are **fast, concurrent and fault-tolerant**: real-time engines, streaming pipelines, isolated sandboxes
 - 🧩 **800+** DSA problems solved across LeetCode (Guardian) and Codeforces
-- 📍 Lucknow, India
 
 ---
 
